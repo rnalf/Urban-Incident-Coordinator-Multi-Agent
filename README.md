@@ -43,7 +43,7 @@ Proyek tersimpan di direktori:
 
 Jalankan server pengembangan:
 ```bash
-cd /Users/rendialfian/.gemini/antigravity/scratch/urban-incident-coordinator
+cd /Users/.gemini/antigravity/scratch/urban-incident-coordinator
 npm run dev
 ```
 Buka browser di: [http://localhost:3000](http://localhost:3000)
